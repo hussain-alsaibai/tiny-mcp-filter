@@ -1,6 +1,32 @@
 [project]
 name = "tiny-mcp-filter"
-version = "0.1.0"
-description = "Zero-dependency tool-call filtering for MCP servers"
+version = "0.2.0"
+description = "Zero-dependency tool-call filtering for MCP servers. Block or allow tools, resolve path arguments before matching them, and bound numeric arguments."
 readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Hussain Al-Saibai", email = "hussain.alsaibai@gmail.com" }]
 requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+]
+keywords = ["mcp", "model-context-protocol", "filtering", "security", "zero-dependency", "stdlib"]
+
+[project.urls]
+Homepage = "https://github.com/hussain-alsaibai/tiny-mcp-filter"
+Issues = "https://github.com/hussain-alsaibai/tiny-mcp-filter/issues"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["mcp_filter"]
